@@ -1,2 +1,0 @@
-#RHS-to-RHS-direct-welded-connections
-Aplicación para el diseño de conexiones soldadas directamente entre miembros con perfiles tubulares rectangulares RHS. Esta aplicación esta basada en el capitulo K   
