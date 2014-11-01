@@ -1,5 +1,5 @@
-##RHS-to-RHS-direct-welded-connections
-
+#RHS-to-RHS-direct-welded-connections
+## DESCRIPCIÓN  
 Aplicación web para el diseño de conexiones soldadas entre miembros con perfiles tubulares rectangulares (**RHS**).
 Esta aplicación web diseña (revisa) los  siguientes tipos de conexiones planas, no reforzadas, soldadas directamente entre miembros de perfiles tubulares rectangulares solicitadas a cargas predominantemente estáticas y sometidas a fuerzas axiales, a momentos de flexión en el plano y flexión fuera del plano de la conexión. 
 
